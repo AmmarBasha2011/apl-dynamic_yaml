@@ -1,0 +1,20 @@
+{
+  "name": "dynamic_yaml",
+  "package": "dynamic-yaml",
+  "version": "1.0.0",
+  "title": "مكتبة dynamic_yaml — مكتبة dynamic_yaml للغة APL للغة APL",
+  "description": "مكتبة dynamic_yaml للغة APL. كلمات عربية للغة APL تلف حزمة dynamic_yaml.",
+  "entry": "dynamic_yaml_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dynamic-yaml"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dynamic_yaml"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dynamic_yaml"
+}
